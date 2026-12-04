@@ -1,17 +1,36 @@
 [
   {
-    "name": "Charlie Stewart",
-    "teamId": 1,
-    "overall": 95
-  },
-  {
-    "name": "Ben Dee",
-    "teamId": 1,
-    "overall": 67
-  },
-  {
-    "name": "Kyle Jarvis",
-    "teamId": 2,
-    "overall": 99
+    "Id": 1,
+    "FirstName": "Charlie",
+    "LastName": "Stewart",
+    "TeamId": 1,
+    "Overall": 95,
+    "Height": "6'1\"",
+    "Weight": 198,
+    "Birthplace": "Toronto, ON",
+    "Speed": 94,
+    "Acceleration": 95,
+    "Agility": 93,
+    "Stopping": 90,
+    "BackwardsSpeed": 85,
+    "BackwardsAgility": 86,
+    "WristShotPower": 92,
+    "WristShotAccuracy": 95,
+    "SlapShotPower": 88,
+    "SlapShotAccuracy": 87,
+    "Deception": 94,
+    "StickHandling": 96,
+    "Deking": 95,
+    "PassingAccuracy": 94,
+    "Receiving": 93,
+    "PassingPower": 90,
+    "Strength": 82,
+    "BodyChecking": 76,
+    "BoardBattles": 84,
+    "Fighting": 60,
+    "Reactions": 95,
+    "DefAwareness": 86,
+    "OffAwareness": 97,
+    "Vision": 96
   }
 ]

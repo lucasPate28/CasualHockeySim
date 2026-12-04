@@ -2,6 +2,7 @@
 
 Console.WriteLine("Hello, World!");
 RosterBase myRosterbase = new RosterBase();
+myRosterbase.buildRosters();
 string ans = " ";
 while (ans != "exit")
     {
@@ -19,18 +20,24 @@ while (ans != "exit")
             string? saveName = Console.ReadLine();
             myRosterbase.loadSave(saveName);
         }
-        else if(ans == "add player")
+        else if (ans == "add player")
         {
             Console.WriteLine("Whats the players name");
-            string? name = Console.ReadLine();
-            Console.WriteLine("Whats the team id");
+            string name = Console.ReadLine() ?? "";
 
-            long.TryParse(Console.ReadLine(), out long team);
+            Console.WriteLine("Whats the team id");
+            int.TryParse(Console.ReadLine(), out int team);
+
             Console.WriteLine("Whats the overall");
-            long.TryParse(Console.ReadLine(), out long overall);
-            myRosterbase.insertPlayer(name, team, overall);
+            int.TryParse(Console.ReadLine(), out int overall);
+
+            myRosterbase.insertPlayer(PlayerImport.CreateDefault(name) with
+            {
+                TeamId = team,
+                Overall = overall
+            });
         }
-        else if(ans == "read")
+    else if(ans == "read")
         {
             Console.WriteLine("Whats the players name");
             string? name = Console.ReadLine();
